@@ -24,7 +24,7 @@ int main()
     masked_raider[2] = 'A'; // 'i' becomes 'A'
     masked_raider[3] = 'D'; // 'v' becomes 'D'
     masked_raider[4] = '!'; // 'e' becomes '!'
-
+    masked_raider[5] = '\0';
     // Print the values again. Both will now show "DEAD!" 
     // This is because jimmy points to the same memory that was just modified
     printf("Masked raider is %s, Jimmy is %s\n", masked_raider, jimmy);
